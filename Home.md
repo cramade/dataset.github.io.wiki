@@ -9,3 +9,4 @@
 * [Greenberg's Dataset](http://saul.cpsc.ucalgary.ca/pmwiki.php/HCIResources/HCIWWWUnixDataSets) : Unix Dataset (Need an email request to Dr. Greenberg)
 * [Balabit Mouse Challenge Dataset](https://github.com/balabit/Mouse-Dynamics-Challenge) : Timing and positioning information of mouse pointers
 * [CERT Dataset](https://resources.sei.cmu.edu/library/asset-view.cfm?assetid=508099) : Insider Threat Test Dataset by CMU CERT
+* [Sentiment140](https://www.kaggle.com/kazanova/sentiment140) : Dataset of sentiment annotated tweets 
